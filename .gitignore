@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.lyx2quarto/
+dolphin/*.desktop
+
+# Sample exported lecture-note outputs
+MQ-II_2025_2026_notas_aulas/
+Ondas_e_MeiosContinuos_2026_2027_notas_aulas/
